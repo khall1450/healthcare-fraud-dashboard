@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-01T01:39:23.067812",
+        "last_updated": "2026-12-02T10:35:08.044164",
         "version": "1.0"
     },
     "actions": [
@@ -16785,6 +16785,60 @@
             "entities": [],
             "state": "OK",
             "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-02-875089415",
+            "date": "2026-12-02",
+            "agency": "HHS-OIG",
+            "type": "Civil Action",
+            "title": "Medical Device Company to Pay $53M to Resolve False Claims Act Allegations Relating to Improper Inducements",
+            "description": "A medical device company agreed to pay $53 million to resolve False Claims Act allegations involving improper inducements to healthcare providers. The settlement addresses claims that the company violated the Anti-Kickback Statute by providing improper financial incentives to induce referrals and purchases of its medical devices. The case involved false claims submitted to Medicare and Medicaid for devices obtained through these kickback arrangements. The company resolved the allegations without admitting liability.",
+            "amount": "$53M",
+            "amount_numeric": 53000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/medical-device-company-to-pay-53m-to-resolve-false-claims-act-allegations-relating-to-improper-inducements/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicaid",
+                "Medical Devices",
+                "False Claims Act",
+                "Kickbacks",
+                "Anti-Kickback"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-11-30-4283563698",
+            "date": "2026-11-30",
+            "agency": "DOJ",
+            "type": "Civil Action",
+            "title": "Medical Device Co. To Pay $53M Over Alleged Kickbacks",
+            "description": "Karl Storz Endoscopy – America Inc. agreed to pay $53 million to resolve False Claims Act allegations that it paid kickbacks to hospitals and healthcare providers to increase sales of surgical products used in Medicare and Medicaid-covered procedures. The Department of Justice announced the settlement on Monday. The case involves kickback schemes designed to boost utilization of the company's endoscopy and surgical devices through improper payments to healthcare providers.",
+            "amount": "$53M",
+            "amount_numeric": 53000000,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2561013?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicaid",
+                "Medical Devices",
+                "Kickbacks",
+                "Anti-Kickback",
+                "False Claims Act"
+            ],
+            "entities": [
+                "Karl Storz Endoscopy – America Inc."
+            ],
+            "state": null,
+            "source_type": "news",
             "auto_fetched": true
         }
     ]
