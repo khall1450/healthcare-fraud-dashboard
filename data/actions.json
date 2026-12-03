@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-02T10:35:08.044164",
+        "last_updated": "2026-12-03T14:54:14.435128",
         "version": "1.0"
     },
     "actions": [
@@ -16840,6 +16840,32 @@
             "state": null,
             "source_type": "news",
             "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-02-3688036963",
+            "date": "2026-12-02",
+            "agency": "Media",
+            "type": "Civil Action",
+            "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme\" hreflang=\"en\">NY behavioral health provider to pay $7.1M in COVID-19-era Medicaid fraud scheme</a>",
+            "description": "A New York behavioral health provider agreed to pay $7.1 million to settle allegations of submitting approximately 50,000 fraudulent telehealth claims during the COVID-19 pandemic. The provider overbilled Medicaid for telehealth calls that were not provided or did not meet coverage requirements. The settlement resolves civil fraud allegations related to improper billing practices during the early pandemic period when telehealth services expanded rapidly.",
+            "amount": "$7.1M",
+            "amount_numeric": 7100000,
+            "officials": [],
+            "link": "https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme",
+            "link_label": "Fierce Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Medicaid",
+                "Telehealth",
+                "False Claims",
+                "COVID-19",
+                "Overbilling"
+            ],
+            "entities": [],
+            "state": "NY",
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "HHS-OIG"
         }
     ]
 }
