@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-04T20:37:26.277417",
+        "last_updated": "2026-12-05T20:14:12.516438",
         "version": "1.0"
     },
     "actions": [
@@ -16863,6 +16863,33 @@
             ],
             "entities": [],
             "state": "NY",
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "HHS-OIG"
+        },
+        {
+            "id": "media-2026-12-04-2029442723",
+            "date": "2026-12-04",
+            "agency": "Media",
+            "type": "Investigation",
+            "title": "Minnesota Medicaid fraud referrals up nearly fivefold in 2026",
+            "description": "Minnesota's Department of Human Services referred 736 major Medicaid fraud cases to the state attorney general's Medicaid Fraud Control Unit through October 29, 2026, representing a nearly fivefold increase from 153 referrals in 2025, according to the department's Office of Inspector General. The significant spike in referrals indicates heightened fraud detection and enforcement activity within Minnesota's Medicaid program, though specific details about individual cases, fraud schemes, or dollar amounts were not disclosed in this report.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://www.beckerspayer.com/payer/medicaid/minnesota-medicaid-fraud-referrals-up-nearly-fivefold-in-2026/",
+            "link_label": "Becker's Payer Report",
+            "social_posts": [],
+            "tags": [
+                "Medicaid",
+                "Program Integrity",
+                "Improper Payments"
+            ],
+            "entities": [
+                "Minnesota Department of Human Services",
+                "Minnesota Attorney General's Medicaid Fraud Control Unit"
+            ],
+            "state": "MN",
             "source_type": "news",
             "auto_fetched": true,
             "related_agency": "HHS-OIG"
