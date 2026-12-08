@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-08T01:44:14.117684",
+        "last_updated": "2026-12-08T23:25:35.610691",
         "version": "1.0"
     },
     "actions": [
@@ -17040,6 +17040,53 @@
             "source_type": "official",
             "auto_fetched": true,
             "related_agency": "HHS-OIG"
+        },
+        {
+            "id": "doj-2026-12-08-2238522131",
+            "date": "2026-12-08",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "Former Connecticut Nurse Charged with Fraudulently Obtaining APRN License, Writing Thousands of Illegal Prescriptions",
+            "description": "Marisol Rodriguez (also known as Marisol Colon), 50, of Lehigh Acres, Florida, a former Connecticut nurse, has been charged with fraudulently obtaining an Advanced Practice Registered Nurse (APRN) license and writing thousands of illegal prescriptions as part of a healthcare fraud scheme. The defendant allegedly used fraudulent credentials to practice as an APRN without proper authorization, resulting in unauthorized prescriptions being dispensed. This scheme defrauded federal healthcare programs through illegitimate prescriptions issued under false pretenses. The case remains in prosecution with additional charges filed.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://www.justice.gov/usao-ct/pr/former-connecticut-nurse-charged-fraudulently-obtaining-aprn-license-writing-thousands",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "Pharmacy Fraud",
+                "False Claims",
+                "NPI Fraud"
+            ],
+            "entities": [
+                "Marisol Rodriguez"
+            ],
+            "state": "CT",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "gao-2026-12-08-2089498025",
+            "date": "2026-12-08",
+            "agency": "GAO",
+            "type": "Audit",
+            "title": "Program Integrity: How Agencies Distribute and Help Protect Funds for Federally Funded, State-Administered Programs",
+            "description": "What GAO Found Funds for 10 of the largest federally funded, state-administered programs flow from the responsible federal government agency to state and local governments or entities. They then subaward funds to public or nonprofit entities responsible for delivering benefits or services to eligible recipients. These 10 programs—supporting health care, social services, food assistance, and disaster response—vary in purpose but generally help support general welfare and community development. Program integrity activities—which encompass fraud risk management, improper payment prevention, payme...",
+            "amount": "$233 billion",
+            "amount_numeric": 233000000000.0,
+            "officials": [],
+            "link": "https://www.gao.gov/products/gao-27-109362",
+            "link_label": "GAO Press Release",
+            "social_posts": [],
+            "tags": [
+                "Program Integrity",
+                "Improper Payments"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true
         }
     ]
 }
