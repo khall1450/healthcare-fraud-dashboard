@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-06T20:15:28.115985",
+        "last_updated": "2026-12-08T01:44:14.117684",
         "version": "1.0"
     },
     "actions": [
@@ -16891,6 +16891,153 @@
             ],
             "state": "MN",
             "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "HHS-OIG"
+        },
+        {
+            "id": "doj-2026-12-07-3348119070",
+            "date": "2026-12-07",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
+            "description": "A Pennsylvania woman pleaded guilty to defrauding Minnesota's Housing Stabilization Services (HSS) program, a Medicaid-funded housing services initiative, by submitting fraudulent claims for services that were never provided. The defendant fraudulently obtained more than $1.8 million from the program. This case was investigated and prosecuted as part of the ongoing collaboration between the U.S. Attorney's Office for the District of Minnesota and the Health Care Fraud Strike Force.",
+            "amount": "$1.8M",
+            "amount_numeric": 1800000,
+            "officials": [],
+            "link": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicaid",
+                "Housing Fraud",
+                "False Claims",
+                "Strike Force",
+                "Improper Payments"
+            ],
+            "entities": [],
+            "state": "MN",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-08-4014200492",
+            "date": "2026-12-08",
+            "agency": "HHS-OIG",
+            "type": "Civil Action",
+            "title": "U.S. Attorney Announces $7.5 Million Settlement With Diagnostic Testing Facility And Its Former CEO For Submitting False Claims To Medicare",
+            "description": "A diagnostic testing facility and its former CEO settled with the U.S. Attorney's office for $7.5 million for submitting false claims to Medicare. The settlement resolves allegations that the facility submitted claims for laboratory tests that were not medically necessary or were not actually provided to patients. The case involved overbilling and false billing practices against the Medicare program. The settlement was announced by the U.S. Attorney's office and handled through HHS-OIG.",
+            "amount": "$7.5M",
+            "amount_numeric": 7500000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/us-attorney-announces-75-million-settlement-with-diagnostic-testing-facility-and-its-former-ceo-for-submitting-false-claims-to-medicare/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Lab Fraud",
+                "False Claims",
+                "False Claims Act",
+                "Overbilling"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true,
+            "related_agency": "HHS-OIG"
+        },
+        {
+            "id": "hhs-oig-2026-12-08-651620579",
+            "date": "2026-12-08",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
+            "description": "An individual identified as an FBI 'Most Wanted Fraudster' was returned to Houston to face charges in a $142 million Medicare fraud scheme. The case involves healthcare fraud that defrauded the Medicare program. This represents a significant criminal enforcement action resulting in the defendant's return for prosecution on Medicare fraud charges.",
+            "amount": "$142M",
+            "amount_numeric": 142000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/fbi-most-wanted-fraudster-returned-to-houston-to-face-charges-in-142m-medicare-fraud-scheme/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "False Claims",
+                "National Takedown"
+            ],
+            "entities": [],
+            "state": "TX",
+            "source_type": "official",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "hhs-oig-2026-12-08-2568651081",
+            "date": "2026-12-08",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
+            "description": "A Los Angeles-area physician pleaded guilty to operating a $10 million hospice fraud scheme that defrauded Medicare. The doctor, through fraudulent certifications and billing practices, submitted false claims to Medicare for hospice services that were not medically necessary or were provided to ineligible patients. The scheme involved billing Medicare for hospice care while patients were simultaneously receiving curative treatments, violating hospice eligibility requirements. The defendant has pleaded guilty and faces sentencing.",
+            "amount": "$10M",
+            "amount_numeric": 10000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/los-angeles-area-doctor-pleads-guilty-to-10m-hospice-fraud-scheme-targeting-medicare/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Hospice Fraud",
+                "False Claims",
+                "False Claims Act"
+            ],
+            "entities": [],
+            "state": "CA",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-08-2513399595",
+            "date": "2026-12-08",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Nurse Who Ran O.C. Hospice Care Facility Sentenced to 15 Months in Federal Prison for Running Multimillion-Dollar Medicare Fraud",
+            "description": "A nurse who operated a hospice care facility in Orange County was sentenced to 15 months in federal prison for orchestrating a multimillion-dollar Medicare fraud scheme. The defendant defrauded the Medicare program through the operation of the hospice facility, submitting false claims and overbilling for services. This case was investigated and prosecuted by federal authorities resulting in a criminal conviction and prison sentence.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/nurse-who-ran-oc-hospice-care-facility-sentenced-to-15-months-in-federal-prison-for-running-multimillion-dollar-medicare-fraud/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Hospice Fraud",
+                "False Claims",
+                "Criminal Enforcement"
+            ],
+            "entities": [],
+            "state": "CA",
+            "source_type": "official",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "hhs-oig-2026-12-08-2302167518",
+            "date": "2026-12-08",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
+            "description": "An Estonian national pleaded guilty to money laundering charges related to healthcare fraud proceeds. The case involves the laundering of funds obtained through healthcare fraud schemes. The defendant was prosecuted for conspiracy to launder monetary instruments derived from healthcare fraud. The guilty plea represents a successful criminal enforcement action by federal authorities targeting financial crimes connected to healthcare fraud operations.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/estonian-national-pleads-guilty-to-laundering-health-care-fraud-proceeds/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Money Laundering",
+                "Healthcare Fraud"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
             "auto_fetched": true,
             "related_agency": "HHS-OIG"
         }
