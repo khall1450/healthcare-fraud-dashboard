@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-08T23:25:35.610691",
+        "last_updated": "2026-12-10T02:45:47.350216",
         "version": "1.0"
     },
     "actions": [
@@ -17087,6 +17087,61 @@
             "state": null,
             "source_type": "official",
             "auto_fetched": true
+        },
+        {
+            "id": "doj-2026-12-09-2825588678",
+            "date": "2026-12-09",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "New Jersey Man Sentenced to 15 Months in Prison for Role in $11 Million Scheme to Defraud the Amtrak Health Care Plan and for Conspiring to Communicate Extortionate Threats",
+            "description": "A New Jersey man was sentenced to 15 months in prison for his role in an $11 million healthcare fraud scheme targeting Amtrak's health care plan. The defendant conspired to communicate extortionate threats related to the scheme. The case involved fraudulent claims submitted to Amtrak's self-insured health benefit plan, resulting in improper payments of $11 million.",
+            "amount": "$11M",
+            "amount_numeric": 11000000,
+            "officials": [],
+            "link": "https://www.justice.gov/usao-nj/pr/new-jersey-man-sentenced-15-months-prison-role-11-million-scheme-defraud-amtrak-health",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "False Claims",
+                "Kickbacks",
+                "Money Laundering"
+            ],
+            "entities": [
+                "Amtrak"
+            ],
+            "state": "NJ",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-09-3117586382",
+            "date": "2026-12-09",
+            "agency": "Media",
+            "type": "Criminal Enforcement",
+            "title": "Upwards of $140M Bilked in 2 California Hospice Fraud Schemes",
+            "description": "Two hospice fraud cases recently unfolded in Los Angeles that together cost Medicare more than $140 million. Hospice nurse, owner receives prison sentence The owner and operator of California-based Azure Hospice Care Inc. recently received a 15-month prison sentence for their role in a fraud scheme. Lynn Galbraith, a hospice nurse, allegedly submitted upwards of […] The post Upwards of $140M Bilked in 2 California Hospice Fraud Schemes appeared first on Hospice News .",
+            "amount": "$140M",
+            "amount_numeric": 140000000,
+            "officials": [
+                "Lynn Galbraith"
+            ],
+            "link": "https://hospicenews.com/2026/12/09/upwards-of-140m-bilked-in-2-california-hospice-fraud-schemes/",
+            "link_label": "Hospice News Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Hospice Fraud",
+                "False Claims",
+                "Criminal Enforcement",
+                "Multi-State"
+            ],
+            "entities": [
+                "Azure Hospice Care Inc."
+            ],
+            "state": "CA",
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
         }
     ]
 }
