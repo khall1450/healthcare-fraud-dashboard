@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-10T02:45:47.350216",
+        "last_updated": "2026-12-11T05:40:34.032446",
         "version": "1.0"
     },
     "actions": [
@@ -17142,6 +17142,127 @@
             "source_type": "news",
             "auto_fetched": true,
             "related_agency": "DOJ"
+        },
+        {
+            "id": "doj-2026-12-10-543433502",
+            "date": "2026-12-10",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
+            "description": "The owner of a Florida medical staffing company was sentenced to 6 months in prison for facilitating an $11 million healthcare fraud scheme involving durable medical equipment (DME). The defendant supplied medical practitioners to a marketing company that used them to perpetrate the DME fraud. As part of the sentence, she was ordered to pay $603,692 in forfeiture and $11,470,148 in restitution to the Medicare trust fund.",
+            "amount": "$11.5M",
+            "amount_numeric": 11470148,
+            "officials": [],
+            "link": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "DME Fraud",
+                "False Claims",
+                "Criminal Enforcement"
+            ],
+            "entities": [
+                "Medical staffing company"
+            ],
+            "state": "FL",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "doj-2026-12-10-3793896092",
+            "date": "2026-12-10",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
+            "description": "A California owner of substance abuse treatment facilities was sentenced to 2 years in prison for paying and receiving over $2 million in illegal kickbacks for patient referrals to treatment facilities throughout Southern California. The defendant violated the Anti-Kickback Statute by providing financial inducements in exchange for patient referrals to their addiction treatment facilities. In addition to imprisonment and 3 years of supervised release, the defendant was ordered to forfeit $987,700 to the United States.",
+            "amount": "$2M+",
+            "amount_numeric": 2000000,
+            "officials": [],
+            "link": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "Addiction Treatment",
+                "Kickbacks",
+                "Anti-Kickback",
+                "Medicaid"
+            ],
+            "entities": [],
+            "state": "CA",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "doj-2026-12-10-1330970033",
+            "date": "2026-12-10",
+            "agency": "DOJ",
+            "type": "Structural/Organizational",
+            "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
+            "description": "The Justice Department today announced the formation of the Health Care Fraud Task Force in the Southern District of New York, a joint partnership between the U.S. Attorney’s Office and the National Fraud Enforcement Division’s Health Care Fraud Section, and the newest location in the Health Care Fraud Section’s Strike Force Program. The Health Care Fraud Task Force will serve as the second Task Force established in the Southern District of New York, along with the Office’s Securities and Commodities Fraud Task Force. Just as the Securities and Commodities Fraud Task Force has served as a glob...",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "Strike Force",
+                "Task Force",
+                "National Takedown"
+            ],
+            "entities": [],
+            "state": "NY",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-11-1079283724",
+            "date": "2026-12-11",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
+            "description": "The owner of a telemedicine company was convicted of a $784 million Medicare fraud scheme involving durable medical equipment (DME). The scheme exploited telehealth services to submit false claims to Medicare for DME that was either not medically necessary or not actually provided to beneficiaries. The conviction resulted from a coordinated investigation and prosecution by federal authorities. The case demonstrates how telehealth platforms can be manipulated to facilitate large-scale Medicare fraud.",
+            "amount": "$784M",
+            "amount_numeric": 784000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/telemedicine-company-owner-convicted-of-784m-medicare-fraud-for-durable-medicine-equipment-scheme/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "DME Fraud",
+                "Telehealth",
+                "False Claims",
+                "False Claims Act"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "hhs-oig-2026-12-11-3611925219",
+            "date": "2026-12-11",
+            "agency": "HHS-OIG",
+            "type": "Administrative Action",
+            "title": "U.S. Attorney’s Office Hosts Meeting of the Western District’s Health Care Fraud Working Group",
+            "description": "The U.S. Attorney's Office for the Western District hosted a meeting of its Health Care Fraud Working Group. This working group brings together federal, state, and local law enforcement officials to coordinate healthcare fraud enforcement efforts. The meeting facilitated inter-agency collaboration on identifying, investigating, and prosecuting healthcare fraud schemes within the Western District's jurisdiction.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/us-attorneys-office-hosts-meeting-of-the-western-districts-health-care-fraud-working-group/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Task Force",
+                "Program Integrity"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true
         }
     ]
 }
