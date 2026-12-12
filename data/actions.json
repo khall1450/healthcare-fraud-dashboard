@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-11T05:40:34.032446",
+        "last_updated": "2026-12-12T05:39:04.822230",
         "version": "1.0"
     },
     "actions": [
@@ -17262,6 +17262,83 @@
             "entities": [],
             "state": null,
             "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-12-3451271244",
+            "date": "2026-12-12",
+            "agency": "HHS-OIG",
+            "type": "Administrative Action",
+            "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
+            "description": "The Department of Justice's Health Care Fraud Section and the U.S. Attorney's Office for the Southern District of New York announced the establishment of a new Health Care Fraud Task Force. This task force represents an organizational and enforcement initiative to coordinate federal healthcare fraud investigations and prosecutions. The announcement indicates a structural expansion of fraud enforcement capabilities in one of the nation's most active federal districts for healthcare fraud cases.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Task Force",
+                "Healthcare Fraud"
+            ],
+            "entities": [
+                "Department of Justice",
+                "U.S. Attorney's Office for the Southern District of New York"
+            ],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-12-411906286",
+            "date": "2026-12-12",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
+            "description": "The owner of a medical staffing company was sentenced to 6 months in prison for facilitating an $11 million healthcare fraud scheme. The defendant used the staffing company to submit false claims to federal healthcare programs by misrepresenting the qualifications and credentials of medical staff members placed at healthcare facilities. The scheme resulted in improper payments totaling approximately $11 million from Medicare and Medicaid. The sentencing follows conviction on charges related to healthcare fraud and false claims.",
+            "amount": "$11M",
+            "amount_numeric": 11000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/owner-of-medical-staffing-company-sentenced-to-6-months-in-prison-for-facilitating-an-11m-health-care-fraud-scheme/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicaid",
+                "False Claims",
+                "False Claims Act",
+                "Hospital Fraud"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-11-177029134",
+            "date": "2026-12-11",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "Telemed Co. Owner Convicted Of $784M Medicare Fraud",
+            "description": "A Florida man who owned a telemedicine company was convicted by federal jury in New Jersey for operating an international telehealth fraud scheme that billed Medicare over $784 million. The scheme involved foreign call centers that fraudulently convinced elderly and disabled Americans to accept orthotic braces they did not need. The company exploited telemedicine to generate false Medicare claims for unnecessary medical devices.",
+            "amount": "$784M",
+            "amount_numeric": 784000000,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2566074?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Telehealth",
+                "Medical Devices",
+                "False Claims",
+                "Unnecessary Procedures",
+                "Elder Fraud",
+                "National Takedown"
+            ],
+            "entities": [],
+            "state": "FL",
+            "source_type": "news",
             "auto_fetched": true
         }
     ]
