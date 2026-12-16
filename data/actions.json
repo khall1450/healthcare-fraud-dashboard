@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-15T09:55:27.071765",
+        "last_updated": "2026-12-16T05:49:02.319847",
         "version": "1.0"
     },
     "actions": [
@@ -17390,6 +17390,60 @@
                 "UnitedHealth Group Inc."
             ],
             "state": null,
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "media-2026-12-15-2368304926",
+            "date": "2026-12-15",
+            "agency": "Media",
+            "type": "Civil Action",
+            "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+            "description": "A federal judge dismissed a lawsuit against UnitedHealth Group that alleged the company overbilled the U.S. government by billions of dollars through improper payments to its private Medicare Advantage plans. The case centered on claims that UnitedHealth systematically inflated risk adjustment payments under Medicare Advantage, allegedly defrauding the federal program. The dismissal represents a significant outcome in litigation concerning one of the largest healthcare insurers' billing practices with Medicare. The specific grounds for dismissal and remaining legal remedies, if any, were not detailed in this report.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+            "link_label": "NYT Health Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicare Advantage",
+                "Overbilling",
+                "Risk Adjustment",
+                "False Claims"
+            ],
+            "entities": [
+                "UnitedHealth Group"
+            ],
+            "state": null,
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "media-2026-12-15-474548741",
+            "date": "2026-12-15",
+            "agency": "State Agency",
+            "type": "Civil Action",
+            "title": "Pharma Co. To Pay $34M To End AGs' Kickback Claims",
+            "description": "Veloxis Pharmaceuticals Inc., a North Carolina-based transplant drug company, agreed to pay $34 million to settle claims from multiple state attorneys general that the company provided illegal kickbacks to healthcare industry professionals and pharmacies, often through elaborate meals and trips. The settlement resolves allegations of violations of state anti-kickback statutes. No criminal charges were mentioned in the settlement announcement.",
+            "amount": "$34M",
+            "amount_numeric": 34000000,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2567392?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Pharmaceutical",
+                "Kickbacks",
+                "Multi-State"
+            ],
+            "entities": [
+                "Veloxis Pharmaceuticals Inc."
+            ],
+            "state": "NC",
             "source_type": "news",
             "auto_fetched": true,
             "related_agency": "DOJ"
