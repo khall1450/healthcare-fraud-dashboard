@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-16T05:49:02.319847",
+        "last_updated": "2026-12-16T20:57:33.573634",
         "version": "1.0"
     },
     "actions": [
@@ -17445,6 +17445,33 @@
             ],
             "state": "NC",
             "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "hhs-oig-2026-12-16-3393642961",
+            "date": "2026-12-16",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Raleigh Man Sentenced to 8 Years in Federal Prison, Ordered to Pay $61.5 Million in Healthcare Fraud and Tax Fraud Case",
+            "description": "A Raleigh man was sentenced to 8 years in federal prison and ordered to pay $61.5 million in restitution for healthcare fraud and tax fraud. The case involved fraudulent healthcare billing and tax evasion schemes. The defendant defrauded Medicare and/or Medicaid through false claims and improper billing practices. This criminal enforcement action was prosecuted by federal authorities with HHS-OIG involvement.",
+            "amount": "$61.5M",
+            "amount_numeric": 61500000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/raleigh-man-sentenced-to-8-years-in-federal-prison-ordered-to-pay-615-million-in-healthcare-fraud-and-tax-fraud-case/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicaid",
+                "False Claims",
+                "False Claims Act",
+                "Overbilling",
+                "Tax Evasion"
+            ],
+            "entities": [],
+            "state": "NC",
+            "source_type": "official",
             "auto_fetched": true,
             "related_agency": "DOJ"
         }
