@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-16T20:57:33.573634",
+        "last_updated": "2026-12-17T17:51:17.620743",
         "version": "1.0"
     },
     "actions": [
@@ -17474,6 +17474,107 @@
             "source_type": "official",
             "auto_fetched": true,
             "related_agency": "DOJ"
+        },
+        {
+            "id": "hhs-oig-2026-12-17-1076660349",
+            "date": "2026-12-17",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
+            "description": "A licensed psychotherapist pleaded guilty to making false statements in connection with a Medicaid fraud scheme. The case involved fraudulent billing to Medicaid for behavioral health services. The psychotherapist submitted false claims and made misrepresentations to conceal the fraud. The guilty plea represents a resolution of criminal charges brought in connection with the scheme, with sentencing to be determined.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/licensed-psychotherapist-pleads-guilty-to-making-false-statements-in-connection-with-medicaid-fraud-scheme/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicaid",
+                "Behavioral Health",
+                "False Claims",
+                "Whistleblower"
+            ],
+            "entities": [],
+            "state": null,
+            "source_type": "official",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "media-2026-12-17-2880845679",
+            "date": "2026-12-17",
+            "agency": "Media",
+            "type": "Civil Action",
+            "title": "Illinois Consultant Must Defend Against Medicare Kickback Suit",
+            "description": "An Illinois-based consultant failed to dismiss a False Claims Act whistleblower suit alleging he worked with others to submit kickback-tainted claims to Medicare and Medicaid. The consultant must now defend against allegations of violating anti-kickback statutes through fraudulent billing practices. The case involves false claims submitted to federal healthcare programs, with the whistleblower seeking to recover damages on behalf of the government.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://news.bloomberglaw.com/health-law-and-business/illinois-consultant-must-defend-against-medicare-kickback-suit?utm_source=rss&utm_medium=HLNW&utm_campaign=000001a2-849a-d521-a3b6-f6be54490001",
+            "link_label": "Bloomberg Law Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicaid",
+                "Kickbacks",
+                "Anti-Kickback",
+                "False Claims Act",
+                "Whistleblower"
+            ],
+            "entities": [],
+            "state": "IL",
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "media-2026-12-17-1905755724",
+            "date": "2026-12-17",
+            "agency": "DOJ",
+            "type": "Civil Action",
+            "title": "CVS, Omnicare Settle False Claims Appeal Following Asset Sale",
+            "description": "CVS Health Corp. and Omnicare Inc. settled a False Claims Act lawsuit alleging the companies defrauded federal healthcare programs by dispensing medications without valid prescriptions. The settlement resolved allegations that the companies submitted false claims to Medicare, Medicaid, and other federal healthcare programs. The settlement amount and specific details regarding the scope of the scheme were not disclosed in the available information. This resolution followed an asset sale transaction involving the defendants.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://news.bloomberglaw.com/health-law-and-business/cvs-omnicare-settle-false-claims-appeal-following-asset-sale?utm_source=rss&utm_medium=HLNW&utm_campaign=0000019c-fc5e-d9a5-a3de-fc7f599e0001",
+            "link_label": "Bloomberg Law Report",
+            "social_posts": [],
+            "tags": [
+                "Pharmacy Fraud",
+                "False Claims Act",
+                "Medicare",
+                "Medicaid"
+            ],
+            "entities": [
+                "CVS Health Corp.",
+                "Omnicare Inc."
+            ],
+            "state": null,
+            "source_type": "news",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-16-3822875158",
+            "date": "2026-12-16",
+            "agency": "DOJ",
+            "type": "Structural/Organizational",
+            "title": "SDNY Health Fraud Task Force Puts Banks Under Microscope",
+            "description": "The Southern District of New York (SDNY) has launched a new healthcare fraud task force that combines SDNY's financial crime expertise with Justice Department resources to increase scrutiny of banks' reporting of suspicious money flows related to healthcare fraud. The task force focuses on enhancing bank compliance with anti-money laundering and reporting obligations in healthcare fraud investigations. This represents an organizational and operational expansion of federal healthcare fraud enforcement capabilities.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2568167?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Task Force",
+                "Money Laundering"
+            ],
+            "entities": [],
+            "state": "NY",
+            "source_type": "news",
+            "auto_fetched": true
         }
     ]
 }
