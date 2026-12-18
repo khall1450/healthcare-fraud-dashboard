@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-17T17:51:17.620743",
+        "last_updated": "2026-12-18T17:36:30.518322",
         "version": "1.0"
     },
     "actions": [
@@ -17573,6 +17573,57 @@
             ],
             "entities": [],
             "state": "NY",
+            "source_type": "news",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-18-3985319228",
+            "date": "2026-12-18",
+            "agency": "HHS-OIG",
+            "type": "Civil Action",
+            "title": "Florida Pharmacies, Pharmacy Management, and Owners Agree to Pay $11.3 Million to Resolve False Claims Act Allegations",
+            "description": "Florida pharmacies and pharmacy management entities along with their owners agreed to pay $11.3 million to resolve False Claims Act allegations involving improper billing to federal healthcare programs. The settlement addresses claims that the pharmacies submitted false claims for pharmacy services and products to Medicare, Medicaid, and other federal health programs. The resolution was reached without admission of liability by the defendants.",
+            "amount": "$11.3M",
+            "amount_numeric": 11300000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/florida-pharmacies-pharmacy-management-and-owners-agree-to-pay-113-million-to-resolve-false-claims-act-allegations/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Pharmacy Fraud",
+                "False Claims Act",
+                "Medicare",
+                "Medicaid",
+                "Overbilling"
+            ],
+            "entities": [],
+            "state": "FL",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-18-920478318",
+            "date": "2026-12-18",
+            "agency": "CMS",
+            "type": "Administrative Action",
+            "title": "CMS estimates $42B in Medicare savings from program integrity efforts",
+            "description": "CMS reported an estimated $42 billion in Medicare savings for fiscal 2025 resulting from program integrity efforts, according to a December 18 report from HHS' Office of the Assistant Secretary for Planning and Evaluation. The estimate is part of CMS' broader anti-fraud initiative across federal healthcare programs, with the agency targeting nearly $90 billion in total federal savings. The report reflects ongoing enforcement and compliance efforts to identify and prevent improper payments and fraud within the Medicare program.",
+            "amount": "$42B",
+            "amount_numeric": 42000000000,
+            "officials": [],
+            "link": "https://www.beckerspayer.com/policy-updates/cms-estimates-42b-in-medicare-savings-from-program-integrity-efforts/",
+            "link_label": "Becker's Payer Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Program Integrity",
+                "Improper Payments"
+            ],
+            "entities": [
+                "CMS",
+                "HHS"
+            ],
+            "state": null,
             "source_type": "news",
             "auto_fetched": true
         }
