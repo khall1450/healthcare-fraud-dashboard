@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-18T17:36:30.518322",
+        "last_updated": "2026-12-19T16:51:33.725691",
         "version": "1.0"
     },
     "actions": [
@@ -17624,6 +17624,130 @@
                 "HHS"
             ],
             "state": null,
+            "source_type": "news",
+            "auto_fetched": true
+        },
+        {
+            "id": "doj-2026-12-18-3813105409",
+            "date": "2026-12-18",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+            "description": "A Los Angeles woman pleaded guilty to a $9 million laboratory testing fraud scheme targeting Medicare. The defendant falsified medical professionals' signatures to enable a laboratory to submit false claims to Medicare for laboratory testing services. The case involves fraudulent billing to the Medicare program through forged authorizations. The defendant's guilty plea resolves her criminal liability for this fraud scheme.",
+            "amount": "$9M",
+            "amount_numeric": 9000000,
+            "officials": [],
+            "link": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+            "link_label": "DOJ Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Lab Fraud",
+                "False Claims",
+                "False Claims Act"
+            ],
+            "entities": [],
+            "state": "CA",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-18-1263344819",
+            "date": "2026-12-18",
+            "agency": "Congress",
+            "type": "Legislation",
+            "title": "CBO: Hospice Fraud Bill Could Save Medicare $3.7B",
+            "description": "The Congressional Budget Office (CBO) projected that the Protecting Seniors and Stopping Fraudsters Act, introduced by Rep. Beth Van Duyne (R-Texas) in May, could save Medicare $3.7 billion if enacted. The proposed legislation is designed to strengthen Medicare oversight, combat hospice fraud schemes, and protect seniors from fraudulent enrollments. The bill targets fraud within the hospice program, which has been identified as a significant source of improper payments to Medicare.",
+            "amount": "$3.7B",
+            "amount_numeric": 3700000000,
+            "officials": [
+                "Rep. Beth Van Duyne"
+            ],
+            "link": "https://hospicenews.com/2026/12/18/cbo-hospice-fraud-bill-could-save-medicare-3-7b/",
+            "link_label": "Hospice News Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Hospice Fraud",
+                "Legislation",
+                "Program Integrity"
+            ],
+            "entities": [],
+            "state": "TX",
+            "source_type": "news",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-18-765217668",
+            "date": "2026-12-18",
+            "agency": "HHS",
+            "type": "Administrative Action",
+            "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts\" hreflang=\"en\">HHS says it saved Medicare $42B in FY2025 through program integrity efforts</a>",
+            "description": "The Trump administration released data reporting that HHS program integrity efforts saved Medicare $42 billion in fiscal year 2025 through initiatives addressing fraud, waste, and abuse. The report highlights the administration's focus on Medicare program integrity but does not detail specific enforcement actions, cases, or investigations. This represents aggregate savings claims from HHS's overall program integrity efforts rather than individual enforcement outcomes.",
+            "amount": "$42B",
+            "amount_numeric": 42000000000,
+            "officials": [],
+            "link": "https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts",
+            "link_label": "Fierce Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Program Integrity"
+            ],
+            "entities": [
+                "HHS"
+            ],
+            "state": null,
+            "source_type": "news",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-18-3433124206",
+            "date": "2026-12-18",
+            "agency": "DOJ",
+            "type": "Civil Action",
+            "title": "Fla. Pharmacy Cos. Settle Kickback Claims For $11.3M",
+            "description": "A group of Florida pharmacy companies and their owners settled federal kickback allegations for $11.3 million. The companies allegedly paid kickbacks to marketers in exchange for invalid prescriptions, which were then submitted to federal health programs for reimbursement. The settlement resolves claims under the Anti-Kickback Statute and False Claims Act. The agreement requires the pharmacies to cease the unlawful conduct and pay the settlement amount to resolve government health program reimbursement claims.",
+            "amount": "$11.3M",
+            "amount_numeric": 11300000,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2569265?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Pharmacy Fraud",
+                "Kickbacks",
+                "Anti-Kickback",
+                "False Claims",
+                "Medicare",
+                "Medicaid"
+            ],
+            "entities": [],
+            "state": "FL",
+            "source_type": "news",
+            "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-18-4103738189",
+            "date": "2026-12-18",
+            "agency": "DOJ",
+            "type": "Criminal Enforcement",
+            "title": "1st Circ. Upholds Surgeon's Overbilling Fraud Conviction",
+            "description": "The First Circuit Court of Appeals affirmed healthcare fraud convictions against a Massachusetts orthopedic surgeon who billed insurers for services never performed and inflated charges for services he did provide. The conviction was supported by substantial evidence including undercover FBI footage documenting the fraudulent billing scheme. The appeals court upheld the original convictions, affirming that the surgeon engaged in systematic overbilling and false claims against healthcare insurers.",
+            "amount": null,
+            "amount_numeric": 0,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2568932?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Hospital Fraud",
+                "False Claims",
+                "Overbilling",
+                "Unnecessary Procedures"
+            ],
+            "entities": [],
+            "state": "MA",
             "source_type": "news",
             "auto_fetched": true
         }
