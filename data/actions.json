@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-21T20:58:13.997200",
+        "last_updated": "2026-12-22T19:01:42.357794",
         "version": "1.0"
     },
     "actions": [
@@ -17773,6 +17773,57 @@
             ],
             "entities": [],
             "state": "PA",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-22-2031499536",
+            "date": "2026-12-22",
+            "agency": "HHS-OIG",
+            "type": "Criminal Enforcement",
+            "title": "Jamestown Pharmacist Sentenced to Federal Prison for $8 Million Health Care Fraud Scheme",
+            "description": "A pharmacist in Jamestown was sentenced to federal prison for orchestrating an $8 million healthcare fraud scheme. The case involved fraudulent billing to Medicare and/or Medicaid through a pharmacy, with charges related to false claims submission. The sentencing represents the conclusion of a criminal prosecution by federal authorities for healthcare fraud affecting federal health programs.",
+            "amount": "$8M",
+            "amount_numeric": 8000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/jamestown-pharmacist-sentenced-to-federal-prison-for-8-million-health-care-fraud-scheme/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Medicaid",
+                "Pharmacy Fraud",
+                "False Claims",
+                "False Claims Act"
+            ],
+            "entities": [],
+            "state": "NY",
+            "source_type": "official",
+            "auto_fetched": true
+        },
+        {
+            "id": "hhs-oig-2026-12-22-1797178388",
+            "date": "2026-12-22",
+            "agency": "HHS-OIG",
+            "type": "Civil Action",
+            "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
+            "description": "Global Wound Care Medical Group entered a $525 million settlement to resolve False Claims Act allegations. The settlement addresses claims that the company submitted false claims to Medicare and other federal healthcare programs for wound care services. This civil resolution represents one of the largest settlements in the wound care fraud enforcement area, resolving allegations of improper billing and false documentation submitted to federal healthcare programs.",
+            "amount": "$525M",
+            "amount_numeric": 525000000,
+            "officials": [],
+            "link": "https://oig.hhs.gov/fraud/enforcement/global-wound-care-medical-group-enters-525m-settlement-to-resolve-false-claims-act-allegations/",
+            "link_label": "HHS-OIG Press Release",
+            "social_posts": [],
+            "tags": [
+                "Wound Care",
+                "False Claims Act",
+                "Medicare",
+                "Improper Payments"
+            ],
+            "entities": [
+                "Global Wound Care Medical Group"
+            ],
+            "state": null,
             "source_type": "official",
             "auto_fetched": true
         }
