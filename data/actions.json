@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-22T19:01:42.357794",
+        "last_updated": "2026-12-23T18:53:57.786622",
         "version": "1.0"
     },
     "actions": [
@@ -17826,6 +17826,57 @@
             "state": null,
             "source_type": "official",
             "auto_fetched": true
+        },
+        {
+            "id": "media-2026-12-23-2631275132",
+            "date": "2026-12-23",
+            "agency": "Media",
+            "type": "Civil Action",
+            "title": "Whistleblower Secures $3 Million in Home Healthcare Fraud Case",
+            "description": "A federal district court ruled that a whistleblower is entitled to $3.4 million in damages and penalties in a 14-year False Claims Act lawsuit against Illinois home healthcare companies. The case alleges the companies engaged in a kickback scheme to defraud federal healthcare programs. The whistleblower's successful qui tam action resulted in the court awarding the statutory penalty and damages amount.",
+            "amount": "$3.4M",
+            "amount_numeric": 3400000,
+            "officials": [],
+            "link": "https://news.bloomberglaw.com/health-law-and-business/whistleblower-secures-3-million-in-home-healthcare-fraud-case?utm_source=rss&utm_medium=HLNW&utm_campaign=000001a2-a3ff-d434-ada6-a3ff13ab0000",
+            "link_label": "Bloomberg Law Report",
+            "social_posts": [],
+            "tags": [
+                "Home Health Fraud",
+                "Kickbacks",
+                "Anti-Kickback",
+                "False Claims Act",
+                "Whistleblower"
+            ],
+            "entities": [],
+            "state": "IL",
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
+        },
+        {
+            "id": "media-2026-12-22-95295242",
+            "date": "2026-12-22",
+            "agency": "Media",
+            "type": "Criminal Enforcement",
+            "title": "Feds Fight Ex-CEO's Bid For New $187M Medicare Fraud Trial",
+            "description": "Federal prosecutors have opposed a motion by a former CEO of a genetic-testing lab to overturn his conviction and obtain a new trial in a $187 million Medicare fraud case. The defendant claims ineffective assistance of counsel based on his defense attorney's subsequent disbarment. The case involves genetic testing lab fraud against Medicare, and prosecutors argue the defendant has not demonstrated grounds for a new trial based on inadequate legal representation.",
+            "amount": "$187M",
+            "amount_numeric": 187000000,
+            "officials": [],
+            "link": "https://www.law360.com/health/articles/2570552?utm_source=rss&utm_medium=rss&utm_campaign=section",
+            "link_label": "Law360 Healthcare Report",
+            "social_posts": [],
+            "tags": [
+                "Medicare",
+                "Genetic Testing",
+                "False Claims",
+                "Criminal Enforcement"
+            ],
+            "entities": [],
+            "state": "FL",
+            "source_type": "news",
+            "auto_fetched": true,
+            "related_agency": "DOJ"
         }
     ]
 }
